@@ -1,0 +1,35 @@
+# ═══════════════════════════════════════════════════════════
+#  HindustanCoin — Python Requirements
+#  Auto-installed by main.py inside a virtual environment
+# ═══════════════════════════════════════════════════════════
+
+# ── Web Framework ─────────────────────────────────────────
+flask==3.0.3
+flask-cors==4.0.1
+
+# ── HTTP Client ───────────────────────────────────────────
+requests==2.32.3
+
+# ── Environment Variables ────────────────────────────────
+python-dotenv==1.0.1
+
+# ── Numerical Computing (LSTM/RNN math) ──────────────────
+numpy==1.26.4
+
+# ── Data Analysis ────────────────────────────────────────
+pandas==2.2.2
+
+# ── Machine Learning — Technical Indicators ──────────────
+ta==0.11.0
+
+# ── NLP — Sentiment Analysis (VADER + TextBlob) ──────────
+vaderSentiment==3.3.2
+textblob==0.18.0
+
+# ── ML — Scikit-learn (MinMaxScaler, RandomForest) ───────
+scikit-learn==1.4.2
+
+# ── Deep Learning — TensorFlow/Keras (LSTM + RNN) ────────
+# TensorFlow is large (~600MB). main.py will install it.
+# If you prefer the lightweight NumPy fallback, comment out:
+tensorflow==2.16.1
